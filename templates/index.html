@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% extends 'base.html' %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+    <h1>Inicio</h1>
+    <a href="{{ url_for('formulario') }}">Ir al formulario</a><br>
+    <a href="{{ url_for('leer_txt') }}">Ver TXT</a> |
+    <a href="{{ url_for('leer_json') }}">Ver JSON</a> |
+    <a href="{{ url_for('leer_csv') }}">Ver CSV</a> |
+    <a href="{{ url_for('usuarios_db') }}">Ver usuarios (DB)</a>
+{% endblock %}
+</title>
+</head>
+<body>
+
+</body>
+</html>

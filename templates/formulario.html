@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% extends 'base.html' %}
+{% block title %}Formulario{% endblock %}
+{% block content %}
+    <h1>Formulario</h1>
+    <form action="{{ url_for('guardar') }}" method="post">
+        <label>Nombre: <input name="nombre" required></label><br>
+        <label>Correo: <input type="email" name="correo" required></label><br>
+        <button type="submit">Guardar</button>
+    </form>
+{% endblock %}
+</title>
+</head>
+<body>
+
+</body>
+</html>
